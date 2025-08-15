@@ -6,7 +6,7 @@ document.addEventListener('mousemove', (e) => {
 });
 
 // Typing effect for greeting
-const greetingText = "Tumko ka lga Bhul gya m Aapka B'day 💖";
+const greetingText = "Kaise ho madam Ji";
 const greetingElement = document.querySelector('.greeting');
 let charIndex = 0;
 
